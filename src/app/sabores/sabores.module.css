@@ -1,0 +1,133 @@
+.container_banner{
+    width: 100%;
+}
+
+.cont_banner {
+    background: url('../../../public/banner-sabores.jpg') no-repeat center;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container_banner h1 {
+    
+    font-size: 90px;
+    color: white;
+    text-shadow: 3px 5px 2px #474747;
+    text-align: center;
+}
+
+.sessao_sabores{
+    width: 100%;
+}
+
+.sessao_sabores h2{
+   text-align: center;
+   margin: 90px 0 50px 0;
+}
+
+.container_sabores{
+    width: 70%;
+    margin: 70px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.container_sabores div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px;
+    width: 30%;
+    box-shadow: 2px 2px 15px 2px #d9dde1;
+    text-align: center;
+}
+
+.container_sabores h3{
+    font-size: 15px;
+}
+.container_sabores p{
+    font-size: 15px;
+}
+
+.imagem{
+    width: 100%;
+    height: auto;
+}
+
+
+/*TELAS 375----------------------------------------*/
+
+@media (max-width:375px){
+
+    .container_banner h1 {
+    font-size: 50px;
+        
+}
+
+.container_sabores{
+    width: 95%;
+    margin: 10px auto;
+    flex-direction: column;
+}
+
+.container_sabores div{
+    
+    width: 100%;
+    margin-bottom: 20px;
+    
+}
+
+}
+
+/*TELAS 376-768---------------------------------------*/
+
+@media (min-width:376px) and (max-width:768px){
+    
+    .container_banner h1 {
+    font-size: 70px;
+
+}
+
+.container_sabores{
+    width: 95%;
+    margin: 20px auto;
+    flex-direction: column;
+}
+
+.container_sabores div{
+    align-items: center;
+    width: 100%;
+    margin-bottom: 20px;
+    
+}
+
+.imagem{
+    width: 60%;
+    height: auto;
+}
+
+}
+
+/*TELAS 769-1024---------------------------------------*/
+
+@media (min-width:769px) and (max-width:1024px){
+
+   .container_sabores{
+    width: 90%;
+    margin: 20px auto;
+    justify-content: space-around;
+    
+} 
+
+.imagem{
+    width: 90%;
+    height: auto;
+}
+
+}

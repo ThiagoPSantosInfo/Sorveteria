@@ -1,141 +1,138 @@
-.page {
-  --background: #fafafa;
-  --foreground: #fff;
-
-  --text-primary: #000;
-  --text-secondary: #666;
-
-  --button-primary-hover: #383838;
-  --button-secondary-hover: #f2f2f2;
-  --button-secondary-border: #ebebeb;
-
-  display: flex;
-  min-height: 100vh;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-geist-sans);
-  background-color: var(--background);
+.container_banner {
+    width: 100%;
+    background-color: #F9DB79;
 }
 
-.main {
-  display: flex;
-  min-height: 100vh;
-  width: 100%;
-  max-width: 800px;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-between;
-  background-color: var(--foreground);
-  padding: 120px 60px;
+.cont_banner {
+    background: url('../../public/banner-home.png') no-repeat center;
+    width: 70%;
+    height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.intro {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
-  gap: 24px;
+.container_banner h1 {
+    
+    font-size: 90px;
+    color: white;
+    text-shadow: 3px 5px 2px #474747;
+    text-align: center;
 }
 
-.intro h1 {
-  max-width: 320px;
-  font-size: 40px;
-  font-weight: 600;
-  line-height: 48px;
-  letter-spacing: -2.4px;
-  text-wrap: balance;
-  color: var(--text-primary);
+.container_informativa{
+    width: 100%;
+    display: flex;
 }
 
-.intro p {
-  max-width: 440px;
-  font-size: 18px;
-  line-height: 32px;
-  text-wrap: balance;
-  color: var(--text-secondary);
+.imagem{
+    width: 50%;
+    height: auto;
 }
 
-.intro a {
-  font-weight: 500;
-  color: var(--text-primary);
+.cont_text{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
 }
 
-.ctas {
-  display: flex;
-  flex-direction: row;
-  width: 100%;
-  max-width: 440px;
-  gap: 16px;
-  font-size: 14px;
+.cont_text h2{
+    font-size: 30px;
 }
 
-.ctas a {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 40px;
-  padding: 0 16px;
-  border-radius: 128px;
-  border: 1px solid transparent;
-  transition: 0.2s;
-  cursor: pointer;
-  width: fit-content;
-  font-weight: 500;
+.cont_text span{
+    margin: 20px;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 500;
 }
 
-a.primary {
-  background: var(--text-primary);
-  color: var(--background);
-  gap: 8px;
+.cont_text p{
+    width: 80%;
+    margin: 0 auto;
+    line-height: 30px;
 }
 
-a.secondary {
-  border-color: var(--button-secondary-border);
+/*TELAS 375----------------------------------------*/
+
+@media (max-width:375px){
+    
+    
+    .container_banner h1 {
+    font-size: 40px;
+    color: white;
+    text-shadow: 3px 5px 2px #474747;
 }
 
-/* Enable hover only on non-touch devices */
-@media (hover: hover) and (pointer: fine) {
-  a.primary:hover {
-    background: var(--button-primary-hover);
-    border-color: transparent;
-  }
-
-  a.secondary:hover {
-    background: var(--button-secondary-hover);
-    border-color: transparent;
-  }
+.container_informativa{
+    display: flex;
+    flex-direction: column;
 }
 
-@media (max-width: 600px) {
-  .main {
-    padding: 48px 24px;
-  }
-
-  .intro {
-    gap: 16px;
-  }
-
-  .intro h1 {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: -1.92px;
-  }
+.imagem{
+    width: 100%;
+    height: auto;
 }
 
-@media (prefers-color-scheme: dark) {
-  .logo {
-    filter: invert();
-  }
+.cont_text{
+    width: 100%;
+    margin: 50px 0;
+    
+}
 
-  .page {
-    --background: #000;
-    --foreground: #000;
+.reverse{
+    flex-direction: column-reverse;
 
-    --text-primary: #ededed;
-    --text-secondary: #999;
+}
 
-    --button-primary-hover: #ccc;
-    --button-secondary-hover: #1a1a1a;
-    --button-secondary-border: #1a1a1a;
-  }
+}
+
+/*TELAS 376-768---------------------------------------*/
+
+@media (min-width:376px) and (max-width:768px){
+    .container_banner h1 {
+    font-size: 50px;
+    color: white;
+    text-shadow: 3px 5px 2px #474747;
+}
+
+.container_informativa{
+    display: flex;
+    flex-direction: column;
+}
+
+.imagem{
+    width: 100%;
+    height: auto;
+}
+
+.cont_text{
+    width: 100%;
+    margin: 50px 0;
+    
+}
+
+.cont_text{
+    width: 100%;
+       
+}
+
+.reverse{
+    flex-direction: column-reverse;
+
+}
+
+}
+
+/*TELAS 769-1024---------------------------------------*/
+
+@media (min-width:769px) and (max-width:1024px){
+
+    .cont_text{
+        padding: 30px 0;
+    }
+
 }

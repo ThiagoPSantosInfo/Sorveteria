@@ -1,0 +1,86 @@
+.container{
+    width: 100%;
+    background-color: #000;
+}
+
+.container_rodape{
+    width: 70%;
+    margin: 0 auto;
+    padding: 100px 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+.img{
+    width: 8%;
+    height: auto;
+    min-width: 100px;
+}
+
+.article{
+    color: #fff;
+    margin: 0 15px;
+}
+
+.autor{
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+}
+
+/*TELAS 375----------------------------------------*/
+
+@media (max-width:375px){
+
+    .container_rodape{
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    
+}
+
+.article{
+    margin: 15px;
+}
+
+.autor{
+    padding: 10px;
+}
+
+}
+
+/*TELAS 376-768---------------------------------------*/
+
+@media (min-width:376px) and (max-width:768px){
+    .container_rodape{
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.article{
+    margin: 15px;
+}
+
+}
+
+/*TELAS 769-1024---------------------------------------*/
+
+@media (min-width:769px) and (max-width:1024px){
+
+    .container_rodape{
+        width: 100%;
+    }
+
+
+    .article{
+    margin: 0 20px;
+}
+
+}
